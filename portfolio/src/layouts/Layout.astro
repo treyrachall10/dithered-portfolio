@@ -10,8 +10,14 @@ import { Font } from "astro:assets";
   </head>
   <body class="flex flex-col bg-black text-white tracking-widest">
 	<Navbar />
-	<main class="flex flex-col items-center">
+	<main class="flex justify-between items-center h-screen">
+		<div>
+			<p>Music Placeholder</p>
+		</div>
     	<slot />
+		<div>
+			<p>Navigation placeholder</p>
+		</div>
   	</main>
   </body>
 </html>
